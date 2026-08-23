@@ -49,11 +49,3 @@ npm run build
 ## Project context
 
 This is a school learning project. It uses public demonstration data and does not implement checkout, payments, user accounts, or a production commerce backend.
-
-## Limitations
-
-Search and pagination depend on the availability and behavior of the external demonstration API. Cart, payment, account, and administration features are intentionally outside the project scope.
-
-## Learning outcomes
-
-The project strengthened my understanding of route-based React applications, reusable layouts, asynchronous request states, search, pagination, and responsive catalogue design.

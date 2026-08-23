@@ -1,16 +1,59 @@
-# React + Vite
+# React Shop Demo
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A small commerce-style learning project for practising React routing, reusable components, API requests, search, pagination, and responsive layouts.
 
-Currently, two official plugins are available:
+[![CI](https://github.com/im24a-gesztelyif/react-shop-demo/actions/workflows/ci.yml/badge.svg)](https://github.com/im24a-gesztelyif/react-shop-demo/actions/workflows/ci.yml)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+![React Shop product catalogue](docs/screenshots/catalogue.png)
 
-## React Compiler
+## Implemented features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Product catalogue loaded from the public DummyJSON API
+- Search with page-aware API requests
+- Previous and next page controls
+- Reusable product cards and a product-detail route
+- Shared header, footer, and layout components
+- About and not-found routes
+- Loading and request-failure fallbacks
 
-## Expanding the ESLint configuration
+## Technology
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React 19
+- React Router
+- Vite
+- Tailwind CSS 4
+- DummyJSON products API
+
+## Architecture
+
+React Router provides catalogue, detail, about, and fallback routes. Shared layout components wrap page-level views, while catalogue state and API requests stay within the relevant product components.
+
+## Setup
+
+```bash
+npm install
+npm run dev
+```
+
+## Configuration
+
+No credentials are required. Product data is requested from the public DummyJSON demonstration API at runtime.
+
+## Verification
+
+```bash
+npm run lint
+npm run build
+```
+
+## Project context
+
+This is a school learning project. It uses public demonstration data and does not implement checkout, payments, user accounts, or a production commerce backend.
+
+## Limitations
+
+Search and pagination depend on the availability and behavior of the external demonstration API. Cart, payment, account, and administration features are intentionally outside the project scope.
+
+## Learning outcomes
+
+The project strengthened my understanding of route-based React applications, reusable layouts, asynchronous request states, search, pagination, and responsive catalogue design.
